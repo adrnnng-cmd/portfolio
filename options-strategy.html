@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Options Strategy: Volatility & The Greeks | Adrian Ng</title>
+    <style>
+        :root {
+            --bg-color: #0b1120;
+            --surface-color: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+            background: rgba(11, 17, 32, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .article-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+
+        .article-tag {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .article-title {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .article-content h2 {
+            font-size: 1.5rem;
+            margin: 2.5rem 0 1rem 0;
+            color: var(--accent-color);
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content ul {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 3rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 5%;
+            border-top: 1px solid #334155;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Adrian<span>Ng</span></a>
+        <nav><a href="index.html">← Back to Hub</a></nav>
+    </header>
+
+    <div class="article-container">
+        <span class="article-tag">Options Strategy Curriculum</span>
+        <h1 class="article-title">Volatility & The Greeks: A Practical Primer for Investors</h1>
+
+        <div class="article-content">
+            <p>For many retail and institutional investors alike, options trading can feel like an opaque box of mathematical formulas. However, true financial literacy in derivatives simply requires understanding the core risk dimensions, affectionately known as "The Greeks."</p>
+
+            <h2>Why The Greeks Matter</h2>
+            <p>When you buy a stock, your risk is one-dimensional: price goes up or down. When you trade options, your risk is multi-dimensional. You are trading price (Delta), time (Theta), and volatility (Vega).</p>
+
+            <ul>
+                <li><strong>Delta (Directional Risk):</strong> Measures how much an option's price is expected to move for every $1 change in the underlying asset. A call option with a 0.50 Delta acts like 50 shares of stock.</li>
+                <li><strong>Gamma (The Accelerator):</strong> The rate of change of Delta. As an option gets closer to being "in the money," Gamma causes Delta to accelerate, increasing your exposure exponentially.</li>
+                <li><strong>Theta (Time Decay):</strong> Options are decaying assets. Theta measures how much value an option loses each day as it approaches expiration.</li>
+                <li><strong>Vega (Volatility Exposure):</strong> The most misunderstood Greek. It measures an option's sensitivity to implied volatility. When market panic sets in, implied volatility spikes, causing option premiums to inflate regardless of price direction.</li>
+            </ul>
+
+            <h2>Applying Strategy to Education</h2>
+            <p>At the institutional level—such as market making desks or within clearinghouses—managing these Greeks on a portfolio level is paramount. Through educational platforms like the Cboe Options Institute, we aim to bridge this institutional framework to all market participants, ensuring that traders aren't just speculating on price, but are strategically managing volatility and time.</p>
+
+            <a href="index.html" class="back-btn">← Back to Curriculum</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Adrian Ng. Built for financial education and strategy sharing.</p>
+    </footer>
+</body>
+</html>

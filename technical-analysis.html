@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Analysis: DeMark Sequential | Adrian Ng</title>
+    <style>
+        :root {
+            --bg-color: #0b1120;
+            --surface-color: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+            background: rgba(11, 17, 32, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .article-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+
+        .article-tag {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .article-title {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .article-content h2 {
+            font-size: 1.5rem;
+            margin: 2.5rem 0 1rem 0;
+            color: var(--accent-color);
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content ul {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 3rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 5%;
+            border-top: 1px solid #334155;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Adrian<span>Ng</span></a>
+        <nav><a href="index.html">← Back to Hub</a></nav>
+    </header>
+
+    <div class="article-container">
+        <span class="article-tag">Technical Analysis Curriculum</span>
+        <h1 class="article-title">Systematic Trading with DeMark Sequential</h1>
+
+        <div class="article-content">
+            <p>Traditional technical indicators like RSI or MACD are often subjective. Traders tend to see what they want to see in the charts. Systematic trading requires objective, rules-based logic. This is where the Tom DeMark (TD) Sequential indicator comes in.</p>
+
+            <h2>The Logic of Market Exhaustion</h2>
+            <p>TD Sequential doesn't try to predict the future; it measures the exhaustion of the current trend. It operates on a strict counting mechanism that helps traders identify when a buying or selling frenzy has mathematically run its course.</p>
+
+            <ul>
+                <li><strong>The Setup (1 to 9):</strong> Requires nine consecutive closes, each one higher (or lower) than the close four bars prior. A completed "9" setup signals an initial point of trend exhaustion.</li>
+                <li><strong>The Intersection:</strong> A risk-management rule ensuring that the market has genuinely consolidated before moving to the next phase.</li>
+                <li><strong>The Countdown (1 to 13):</strong> Following a valid setup, the indicator counts 13 prints that close higher (or lower) than the close two bars prior. A "13" signals profound exhaustion and a high probability of trend reversal.</li>
+            </ul>
+
+            <h2>Coding the Strategy</h2>
+            <p>As part of my educational framework, I heavily utilize Python and TradingView's Pine Script to backtest these models. By coding the TD rules into an automated strategy, we remove human emotion, allowing for pure quantitative analysis of risk-reward ratios and historical drawdowns. Education in modern technical analysis must be paired with programmatic verification.</p>
+
+            <a href="index.html" class="back-btn">← Back to Curriculum</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Adrian Ng. Built for financial education and strategy sharing.</p>
+    </footer>
+</body>
+</html>

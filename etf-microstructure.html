@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Microstructure: ETFs & Digital Assets | Adrian Ng</title>
+    <style>
+        :root {
+            --bg-color: #0b1120;
+            --surface-color: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+            background: rgba(11, 17, 32, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .article-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+
+        .article-tag {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .article-title {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .article-content h2 {
+            font-size: 1.5rem;
+            margin: 2.5rem 0 1rem 0;
+            color: var(--accent-color);
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content ul {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 3rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 5%;
+            border-top: 1px solid #334155;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Adrian<span>Ng</span></a>
+        <nav><a href="index.html">← Back to Hub</a></nav>
+    </header>
+
+    <div class="article-container">
+        <span class="article-tag">Market Microstructure Curriculum</span>
+        <h1 class="article-title">From ETFs to Stablecoins: Understanding Primary Markets</h1>
+
+        <div class="article-content">
+            <p>Why doesn't an ETF's price wildly detach from the value of its underlying assets? The answer lies in the primary market infrastructure—specifically, the Creation and Redemption mechanism.</p>
+
+            <h2>The Role of the Authorized Participant (AP)</h2>
+            <p>Retail investors buy and sell ETFs on the secondary market (like the stock exchange). But Authorized Participants (APs)—typically large financial institutions—operate in the primary market. If an ETF's price rises above its Net Asset Value (NAV), an AP will buy the underlying basket of stocks, deliver them to the ETF issuer, and receive new ETF shares in return to sell on the open market. This arbitrage instantly brings the ETF price back in line with the NAV.</p>
+
+            <h2>Digital Assets and Tokenization</h2>
+            <p>Interestingly, this exact same infrastructure is how modern digital assets operate. Fiat-backed stablecoins rely on a nearly identical creation/redemption workflow to maintain their peg to the US Dollar. Furthermore, the advent of Spot Bitcoin ETFs has fully merged cryptocurrency mechanics with traditional market microstructure.</p>
+
+            <p>Understanding these plumbing mechanics is crucial for institutional investors navigating liquidity, and it remains a core pillar of the educational content I develop for emerging asset classes.</p>
+
+            <a href="index.html" class="back-btn">← Back to Curriculum</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Adrian Ng. Built for financial education and strategy sharing.</p>
+    </footer>
+</body>
+</html>
